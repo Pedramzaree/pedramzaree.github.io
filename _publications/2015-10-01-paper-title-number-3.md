@@ -4,10 +4,10 @@ collection: publications
 category: conferences
 permalink: /publication/2024-07-01-llm-vulnerabilities-tutorial
 excerpt: "A comprehensive taxonomy of adversarial attacks on large language models, covering jailbreaks, prompt injection, and multimodal threats."
-date: 2024-07-01
-venue: "ACL Tutorial"
-paperurl: "https://llm-vulnerability.github.io/"
-<!-- slidesurl: "" # optional -->
+date: 2024-08-11
+venue: "ACL 2024 (Tutorial)"
+paperurl: "https://aclanthology.org/2024.acl-tutorials.5/"
+slidesurl: "https://llm-vulnerability.github.io/"
 <!-- bibtexurl: "" # optional -->
 ---
 

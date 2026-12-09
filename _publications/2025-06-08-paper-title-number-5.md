@@ -4,8 +4,8 @@ collection: publications
 category: conferences
 permalink: /publication/2024-llm-adversarial-survey
 excerpt: "We survey and systematize vulnerabilities in large language models exposed by adversarial attacks, including jailbreaks, prompt injection, privacy leakage, and multimodal threats."
-date: 2024-06-01
-venue: "Arxived"
+date: 2023-10-17
+venue: "arXiv preprint"
 paperurl: "https://arxiv.org/abs/2310.10844"
 <!--  slidesurl: "" # optional -->
 <!--  bibtexurl: "" # optional -->

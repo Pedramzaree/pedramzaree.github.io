@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "----   Pedram  Zaree   ----"
+title                    : "Pedram Zaree"
 title_separator          : ""
 name                     : &name "Pedram Zaree"
-description              : &description "Pedram's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Pedram Zaree, CS PhD Candidate at UC Riverside researching the security, privacy, and safety of AI systems (LLMs, VLMs, AI agents)."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://pedramzaree.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -25,8 +25,8 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Pedram Zaree"
-  pronouns         : # example: "He/Him/His"  
-  bio              : "4th year Computer Science PhD student @ University of California, Riverside"
+  pronouns         : "He/Him"  
+  bio              : "5th-year CS PhD Candidate @ UC Riverside · AI security, privacy & safety"
   location         : "Riverside, CA, US"
   employer         : "University of California, Riverside"
   uri              : # URL
